@@ -1,0 +1,6 @@
+
+{
+  "name": "Gemini-style Universal AI Chat",
+  "description": "A high-performance, mobile-first AI chat interface with OpenRouter streaming support, dark mode, and persistent chat history.",
+  "requestFramePermissions": []
+}
